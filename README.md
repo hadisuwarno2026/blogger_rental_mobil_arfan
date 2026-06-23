@@ -4,7 +4,7 @@ Website resmi Savanna Travelindo untuk layanan **rental mobil** di Balikpapan.
 Proyek ini dibuat menggunakan **Blogger** sebagai platform utama dengan integrasi HTML, CSS, dan JavaScript sederhana.
 
 ## 🌐 Link Website
-[Armada Kami](https://arfan-travelindo.blogspot.com/?m=1#armada)
+[arfan-travelindo.blogspot.com](https://arfan-travelindo.blogspot.com/?m=1#armada)
 
 ## 🚗 Layanan
 - Pilihan armada lengkap: city car, MPV, SUV, hingga premium.
